@@ -18,6 +18,8 @@ const branco = $(".box-branco");
 
 function backgroundColor(codigo) {
 
+    console.log(codigo)
+
     if(codigo) {
         localStorage.setItem("color", codigo);
     } 
